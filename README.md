@@ -61,7 +61,7 @@ Firestore의 실시간 데이터 업데이트 기능을 활용하여 새로고�
 
 다음 주소로 접속하면 별도의 프로그램 설치 없이 웹사이트를 사용할 수 있습니다.
 
-https://dormitory-match.in-out.kr/
+https://domitory-match.in-out.kr/
 
 **사용 순서**
 
@@ -340,7 +340,7 @@ Firebase 연동 후 실제 브라우저에서 일반 사용자 계정 2개와 �
 - [공통 Firebase 모듈 — firebase.js](https://github.com/nyarq/matching_site/blob/main/firebase.js)
 - [Firebase 연동 가이드](https://github.com/nyarq/matching_site/blob/main/FIREBASE_GUIDE.md)
 - [게시판 연동 문서](https://github.com/nyarq/matching_site/blob/main/POSTS_INTEGRATION.md)
-- [배포된 웹사이트](https://dormitory-match.in-out.kr/)
+- [배포된 웹사이트](https://domitory-match.in-out.kr/)
 
 본 저장소는 창의적 공학설계(AD) 6조 팀 프로젝트에서 제가 담당한 부분을 정리한 개인 프로젝트 소개 페이지입니다.
 
