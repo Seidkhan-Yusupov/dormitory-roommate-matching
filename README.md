@@ -17,7 +17,7 @@
 https://github.com/nyarq/matching_site
 
 **배포된 웹사이트:**  
-https://dormitory-match.in-out.kr/
+https://domitory-match.in-out.kr/
 
 ---
 
